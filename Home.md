@@ -1,3 +1,5 @@
+The official released version of BASINS is available from EPA at https://www.epa.gov/exposure-assessment-models/basins
+
 To get BASINS up and running in Visual Studio:
 
 1. Install Visual Studio 2015. The free version works fine. Visual Basic and C# are both required.
