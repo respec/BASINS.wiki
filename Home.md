@@ -1,4 +1,5 @@
-The official released version of BASINS is available from EPA at https://www.epa.gov/exposure-assessment-models/basins
+The official released version of BASINS is available from EPA at:
+https://www.epa.gov/exposure-assessment-models/basins
 
 To get BASINS up and running in Visual Studio:
 
