@@ -14,9 +14,9 @@ To get BASINS up and running in Visual Studio:
  * A sidebar will open with GitHub as an option, choose Connect under GitHub.
  * Log in with your GitHub account.
  * Under GitHub in the sidebar (which may be smaller now that you have logged in) you will see the Clone option. Click it.
- * If you see respec as a group, choose BASINS from it, otherwise if you see "Local Git Repositories", choose clone and specify: https://github.com/respec/BASINS.git
+ * If you see respec as a group, you can choose BASINS from it. If not, close the "Clone a GitHub Repository" window, find "Local Git Repositories" in the Team Explorer Connect sidebar, choose Clone, and specify: https://github.com/respec/BASINS.git as the URL.
  * Choose a local folder to clone into (it will create a folder named BASINS inside the folder you choose.)
- * After it takes a little time to download, BASINS will appear as an item under GitHub and as an item at the bottom under Local Git Repositories.
+ * After it takes a little time to download, BASINS will appear as an item at the bottom under Local Git Repositories.
  * Double-click BASINS under Local Git Repositories, then expand Solutions, then double-click BASINS40_15.sln to open it.
 
 1. Note: the next instructions assume BASINS is now in local folder dev\BASINS, adjust as needed
