@@ -3,14 +3,14 @@ HSPEXP+ is being developed by RESPEC to support calibration of watershed models 
 
 Please refer to the HSPEXP+ user's manual, available with the installation, to learn about its functionalities and limitations.
 
-Acknowledgements
+## Acknowledgements
 The Clean Water Fund of Minnesota partially supported the development of HSPEXP+, and is continuing to support the new enhancements. RESPEC also acknowledges following modelers who tested the initial versions of HSPEXP+ and provided valuable feedback.
 
 Dr. Trent Biggs (San Diego State University)
 Greg Koltun (USGS)
 Ammara Talib (University of Massachusetts)
 Kristina Tolman (Texas State University)
-User Assistance and Feedback
+## User Assistance and Feedback
 As indicated earlier, active support for HSPEXP+ is not available; however, feedback may be provided at hspexpplus@respec.com. Please register as HSPEXP+ user to be informed of future updates.
 
 Reference to HSPEXP+ should be as follows.
