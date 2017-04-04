@@ -11,7 +11,7 @@ Greg Koltun (USGS)
 Ammara Talib (University of Massachusetts)
 Kristina Tolman (Texas State University)
 ## User Assistance and Feedback
-As indicated earlier, active support for HSPEXP+ is not available; however, feedback may be provided at hspexpplus@respec.com. Please register as HSPEXP+ user to be informed of future updates.
+As indicated earlier, active support for HSPEXP+ is not available; however, feedback may be provided at hspexpplus@respec.com. Please [register](http://www.aquaterra.com/resources/downloads/HSPEXP+User.php) as HSPEXP+ user to be informed of future updates.
 
 Reference to HSPEXP+ should be as follows.
 
