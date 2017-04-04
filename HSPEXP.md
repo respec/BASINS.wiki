@@ -17,4 +17,4 @@ Reference to HSPEXP+ should be as follows.
 
 Mishra, Anurag, Brian R. Bicknell, Paul B. Duda, Anthony S. Donigian, Jr. and Mark H. Gray. 2017. HSPEXP+: An Enhanced Expert System for HSPF Model Calibration—A Case Study of the Snake River Watershed in Minnesota. Journal of Water Management Modeling 25:C422. https://doi.org/10.14796/JWMM.C422 
 
-Direct link to download [HSPEXP+1.30](https://github.com/respec/BASINS/raw/master/HSPEXP/Output/HSPEXP%2B1.30SetUp.exe)
+[Latest Version of HSPEXP+](https://github.com/respec/BASINS/releases/tag/v1.30)
