@@ -1,5 +1,3 @@
-<b>SARA Timeseries Utility Tool</b>
-
 <b>Disclaimer</b><br>
 The suite of Water Quality (WQ) Modeling Tools developed by the San Antonio River Authority (SARA) includes the WQ Modeling Standards, The Timeseries Utility Tool (TUT), The Load Reduction Tool (LRT), The Enhanced Best Management Practices (BMP) Tool and associated BMP Tool Database, the Simulation Manager, and the BMP Processor/Reporter Tool. These tools are provided as a courtesy by the San Antonio River Authority, in order to help SARA stakeholders and the general communities better evaluate WQ conditions and select/evaluate BMPs and Low Impact Development (LID). The San Antonio River Authority does not represent or warrant that these tools are appropriate or will work properly for any specific project. Use of the SARA Tools is at your own risk, and you agree that you will hold SARA and its tool development consultant team harmless from any losses you suffer related to the use of the SARA Tools. Any modification or reuse of the SARA WQ Modeling Tools will require prior written permission from SARA. 
 
