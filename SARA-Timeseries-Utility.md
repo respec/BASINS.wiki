@@ -12,7 +12,7 @@ Users can open data files by clicking on the "Open File" button or drag-n-drop t
 Currently, it supports the following data file format:
 <ul>
 <li>GSSHA Time series
-<li>HSPF Binary Output
+<li>HSPF Binary Output (handles large files, >2GB)
 <li>NCDC New Data Files
 <li>SUSTAIN or PLTGEN Time series
 <li>USGS RDB File
